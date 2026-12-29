@@ -5,7 +5,7 @@ export const projects = [
   {
     "title": "SMart Sales Forecasting",
     "description": "Upload a sales CSV or explore sample data. Compare product trends and forecast demand for the next three or six months directly in your browser.",
-    "image": "/prev-projects/sales_forecasting_dashboard.png",
+    "image": "/prev-projects/sales_forecasting_dashboard.png?v=cb32da88",
     "tags": [
       "React",
       "TensorFlow.js",
