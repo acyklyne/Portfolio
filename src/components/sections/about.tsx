@@ -36,12 +36,12 @@ export function AboutSection() {
           </div>
 
           <div className="md:col-span-3">
-            <h2 className="text-3xl font-semibold mb-4">Data Analyst  /  Developer  /  Founder & Lead Tech</h2>
+            <h2 className="text-3xl font-semibold mb-4">AI Engineer · Founder of The Techsmith</h2>
             <p className="text-lg text-muted-foreground mb-6">
-              I'm a passionate and creative developer with a knack for building beautiful, interactive, and accessible web applications. With a strong foundation in modern frontend technologies, I strive to create seamless user experiences that are both functional and delightful.
+              At Gur Lavi Corp / Telavi, I helped build a customer and revenue management platform in ERPNext. I designed how customer records, orders, and fulfillment updates move between ERPNext and NetSuite, and mapped the steps from checkout to activation for an AI agent service.
             </p>
             <p className="text-lg text-muted-foreground mb-8">
-              From crafting pixel-perfect UIs to architecting scalable solutions, I love tackling new challenges and continuously learning. When I'm not coding, you can find me exploring new design trends or contributing to open-source projects.
+              At Lazada, I used SQL and Python to check millions of shipment records against invoices and automate finance reports. Through The Techsmith, I work with small businesses on everything from launching websites to troubleshooting their networks.
             </p>
 
             {/* CV Download Button */}

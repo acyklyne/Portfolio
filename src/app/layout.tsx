@@ -8,7 +8,7 @@ import { Toaster } from '@/components/ui/toaster'
 
 export const metadata: Metadata = {
   title: 'ACY KLYNE B. AGUILAR',
-  description: 'A modern, interactive personal portfolio for Acy Klyne B. Aguilar.',
+  description: 'Acy Klyne B. Aguilar, AI Engineer and founder of The Techsmith. Explore sales forecasting, ERP integrations, and logistics analytics.',
   icons: {
     icon: '/Com.ico',
   },

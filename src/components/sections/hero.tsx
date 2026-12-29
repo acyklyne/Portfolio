@@ -32,7 +32,7 @@ export function HeroSection() {
         </h1>
 
         <p className="mt-4 max-w-md mx-auto text-lg text-muted-foreground md:text-xl">
-          A passionate developer crafting modern, interactive, and beautiful web experiences.
+          AI Engineer at Gur Lavi Corp / Telavi and founder of The Techsmith. I build software for sales, logistics, and customer operations.
         </p>
 
         <div className="mt-8 flex justify-center">

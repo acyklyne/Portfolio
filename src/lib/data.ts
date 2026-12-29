@@ -3,6 +3,18 @@ import { Icons } from "@/components/icons";
 
 export const projects = [
   {
+    "title": "SMart Sales Forecasting",
+    "description": "Upload a sales CSV or explore sample data. Compare product trends and forecast demand for the next three or six months directly in your browser.",
+    "image": "/prev-projects/sales_forecasting_dashboard.png",
+    "tags": [
+      "React",
+      "TensorFlow.js",
+      "Vite",
+      "Recharts"
+    ],
+    "link": "https://acyklyne.github.io/Smart_Sales_Forecasting_System/"
+  },
+  {
     title: "PNC iLab Reserve",
     description:
       "A project focused on optimizing iLab reservation workflows to improve scheduling efficiency and user experience.",
@@ -63,63 +75,63 @@ export const certifications = [
     title: "Installing & Configuring Computer Systems",
     issuer: "TESDA",
     date: "2025",
-    pdf: "/certficates/AGUILAR_TESDA_INSTALLING_CONFIGURING_COMPUTER_SYSTEMS.pdf",
+    pdf: "/certifcates/AGUILAR_TESDA_INSTALLING_CONFIGURING_COMPUTER_SYSTEMS.pdf",
     previewImage: "/preview/AGUILAR_TESDA_INSTALLING_CONFIGURING_COMPUTER_SYSTEMS.png",
   },
   {
     title: "C++ Essentials 1",
     issuer: "Cisco",
     date: "2025",
-    pdf: "/certficates/CPLUSPLUS_Essentials_1.pdf",
+    pdf: "/certifcates/CPLUSPLUS_Essentials_1.pdf",
     previewImage: "/preview/CPLUSPLUS_Essentials_1.png",
   },
   {
     title: "Computer Hardware Basics",
     issuer: "Cisco",
     date: "2025",
-    pdf: "/certficates/Computer_Hardware_Basics.pdf",
+    pdf: "/certifcates/Computer_Hardware_Basics.pdf",
     previewImage: "/preview/Computer_Hardware_Basics.png",
   },
   {
     title: "Intro to Modern AI",
     issuer: "Cisco",
     date: "2025",
-    pdf: "/certficates/Intro_to_Modern_AI.pdf",
+    pdf: "/certifcates/Intro_to_Modern_AI.pdf",
     previewImage: "/preview/Intro_to_Modern_AI.png",
   },
   {
     title: "AWS Amazon Aurora MySQL Basics",
     issuer: "AWS",
     date: "2024",
-    pdf: "/certficates/AWS_Amazon_Aurora_MySQL_Basics.pdf",
+    pdf: "/certifcates/AWS_Amazon_Aurora_MySQL_Basics.pdf",
     previewImage: "/preview/AWS_Amazon_Aurora_MySQL_Basics.png",
   },
   {
     title: "Fundamentals of Data Analytics 1",
     issuer: "AWS",
     date: "2024",
-    pdf: "/certficates/AWS_Skill_Builder_1.pdf",
+    pdf: "/certifcates/AWS_Skill_Builder_1.pdf",
     previewImage: "/preview/AWS_Skill_Builder_1.png",
   },
   {
     title: "Fundamentals of Data Analytics 2",
     issuer: "AWS",
     date: "2024",
-    pdf: "/certficates/AWS_Skill_Builder_2.pdf",
+    pdf: "/certifcates/AWS_Skill_Builder_2.pdf",
     previewImage: "/preview/AWS_Skill_Builder_2.png",
   },
   {
     title: "Smartrepreneurship 101",
     issuer: "TESDA",
     date: "2023",
-    pdf: "/certficates/AGUILAR_TESDA_SMARTREPRENEURSHIP_101.pdf",
+    pdf: "/certifcates/AGUILAR_TESDA_SMARTREPRENEURSHIP_101.pdf",
     previewImage: "/preview/AGUILAR_TESDA_SMARTREPRENEURSHIP_101.png",
   },
   {
     title: "Intro to CSS",
     issuer: "TESDA",
     date: "2023",
-    pdf: "/certficates/AGUILAR_TESDA_INTRO_TO_CSS.pdf",
+    pdf: "/certifcates/AGUILAR_TESDA_INTRO_TO_CSS.pdf",
     previewImage: "/preview/AGUILAR_TESDA_INTRO_TO_CSS.png",
   },
 ];
